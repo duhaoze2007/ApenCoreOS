@@ -1,0 +1,33 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# BusyBox udhcpc event script for ApenCoreOS: configure IPv4, default
+# route and DNS from the lease environment (interface, ip, subnet,
+# broadcast, router, dns are provided by udhcpc).
+case "$1" in
+bound|renew)
+    if [ -n "$broadcast" ]; then
+        /bin/busybox ifconfig "$interface" "$ip" broadcast "$broadcast" \
+            netmask "${subnet:-255.255.255.0}" up 2>/dev/null
+    else
+        /bin/busybox ifconfig "$interface" "$ip" \
+            netmask "${subnet:-255.255.255.0}" up 2>/dev/null
+    fi
+    metric=0
+    for r in $router; do
+        /usr/sbin/ip route replace default via "$r" dev "$interface" \
+            metric "$metric" 2>/dev/null || \
+        /bin/busybox route add default gw "$r" dev "$interface" 2>/dev/null
+        metric=$((metric + 1))
+    done
+    if [ -n "$dns" ]; then
+        {
+            echo "# written by udhcpc on $interface"
+            for d in $dns; do echo "nameserver $d"; done
+        } > /etc/resolv.conf
+    fi
+    ;;
+deconfig)
+    /usr/sbin/ip addr flush dev "$interface" 2>/dev/null
+    ;;
+esac
+exit 0

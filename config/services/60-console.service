@@ -1,0 +1,6 @@
+[Service]
+Name=Console Login
+Description=Auto-login root console on tty1
+Exec=exec /sbin/agetty --autologin root --noclear tty1 linux
+Type=simple
+Restart=always

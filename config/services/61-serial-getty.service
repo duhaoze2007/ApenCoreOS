@@ -1,0 +1,6 @@
+[Service]
+Name=Serial Console
+Description=Auto-login root console on ttyS0 (115200 8N1)
+Exec=exec /sbin/agetty --autologin root --noclear 115200 ttyS0 vt100
+Type=simple
+Restart=always

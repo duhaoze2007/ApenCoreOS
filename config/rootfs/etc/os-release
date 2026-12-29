@@ -1,0 +1,10 @@
+PRETTY_NAME="ApenCoreOS 0.1.0 (Prototype)"
+NAME="ApenCoreOS"
+VERSION_ID="0.1.0"
+VERSION="0.1.0 Prototype"
+VERSION_CODENAME=prototype
+ID=apencore
+ID_LIKE=linux
+HOME_URL="https://github.com/duhaoze2007/ApenCoreOS"
+BUG_REPORT_URL="https://github.com/duhaoze2007/ApenCoreOS/issues"
+LICENSE="GPL-3.0-or-later"

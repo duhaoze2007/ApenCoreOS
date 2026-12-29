@@ -1,0 +1,6 @@
+[Service]
+Name=Device Manager
+Description=udev device manager (systemd-udevd)
+Exec=exec /usr/lib/apencore/udev-start
+Type=oneshot
+Restart=no

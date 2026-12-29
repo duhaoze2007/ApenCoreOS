@@ -1,0 +1,9 @@
+ApenCoreOS 0.1.0 (Prototype) - Industrial Micro-OS
+
+  apencore-ctl info              system overview
+  apencore-ctl health            init + daemon + core module check
+  apencore-ctl service list      supervised services
+  apencore-ctl net list          network interfaces
+  apencore-ctl watchdog status   kernel heartbeat watchdog
+
+Graphical desktop runs on VT7.  Documentation: /usr/share/apencore/QUICKSTART.md

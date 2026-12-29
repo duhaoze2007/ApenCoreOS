@@ -1,0 +1,13 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# ApenCoreOS desktop session: window manager + desktop shell.
+export XDG_RUNTIME_DIR=/run/user/0
+mkdir -p "$XDG_RUNTIME_DIR"
+chmod 700 "$XDG_RUNTIME_DIR" 2>/dev/null
+export LANG=en_US.UTF-8
+export NO_AT_BRIDGE=1
+export XCURSOR_THEME=Adwaita
+export XCURSOR_SIZE=16
+/usr/bin/openbox --config-file /etc/apencore/openbox/rc.xml &
+sleep 1
+exec /usr/bin/apencore-desktop

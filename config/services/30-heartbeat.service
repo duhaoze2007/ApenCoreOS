@@ -1,0 +1,6 @@
+[Service]
+Name=Heartbeat Companion
+Description=Pings the apencore_core watchdog while it is armed
+Exec=exec /usr/bin/apencore-heartbeat --interval-ms 500
+Type=simple
+Restart=always

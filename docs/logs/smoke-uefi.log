@@ -1,0 +1,23 @@
+PASS  apencore-init + apencored + core module health
+PASS  info reports the core module
+PASS  /dev/apencore character device
+PASS  sysfs version 0.1.0
+PASS  sysfs heartbeat counter
+PASS  X11 service running
+PASS  apencored RPC: hardware inventory
+PASS  network interface list
+PASS  hostname write + readback
+PASS  timezone write + readback
+PASS  watchdog arm / heartbeat / disarm
+PASS  X display reachable at :0
+PASS  service logs readable
+PASS  GUI launch: apencore-files
+PASS  GUI launch: apencore-terminal
+PASS  GUI launch: apencore-monitor
+PASS  GUI launch: apencore-settings
+PASS  GUI launch: apencore-editor
+PASS  GUI launch: apencore-calc
+PASS  GUI launch: apencore-paint
+PASS  GUI launch: apencore-clock
+PASS  GUI launch: apencore-services
+ApenCoreOS smoke test: 22 passed, 0 failed

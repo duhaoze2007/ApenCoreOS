@@ -1,0 +1,57 @@
+ApenCoreOS initramfs: live root on /dev/sr0
+[apencore-init 07:44:20] ApenCoreOS init starting (PID 1)
+[apencore-init 07:44:20] loaded apencore_core.ko (kernel 6.8.0-163-generic)
+[apencore-init 07:44:20] registered service 00-udev (oneshot)
+[apencore-init 07:44:20] registered service 10-dbus (simple)
+[apencore-init 07:44:20] registered service 20-apencored (simple)
+[apencore-init 07:44:20] registered service 30-heartbeat (simple)
+[apencore-init 07:44:20] registered service 40-x11 (simple)
+[apencore-init 07:44:20] registered service 50-network (oneshot)
+[apencore-init 07:44:20] registered service 60-console (simple)
+[apencore-init 07:44:20] registered service 61-serial-getty (simple)
+[apencore-init 07:44:20] started 00-udev (pid 113, boot, oneshot)
+[apencore-init 07:44:24] 00-udev exited (status 0)
+[apencore-init 07:44:24] started 10-dbus (pid 142, boot)
+[apencore-init 07:44:24] started 20-apencored (pid 143, boot)
+[apencore-init 07:44:24] started 30-heartbeat (pid 144, boot)
+[apencore-init 07:44:24] started 40-x11 (pid 145, boot)
+[apencore-init 07:44:24] started 50-network (pid 146, boot, oneshot)
+[apencore-init 07:44:27] 50-network exited (status 0)
+[apencore-init 07:44:27] started 60-console (pid 157, boot)
+[apencore-init 07:44:27] started 61-serial-getty (pid 158, boot)
+
+
+   _    ____  _____ _   _  ____ ___  ____  _____    ___  ____
+  /   |  _ | ____|  | |/ ___/ _ |  _ | ____|  / _ / ___|
+ / _  | |_) |  _| |  | | |  | | | | |_) |  _|   | | | ___ 
+/ ___ |  __/| |___| |  | |__| |_| |  _ <| |___  | |_| |___) |
+/_/   __|   |_____|_| _|_______/|_| ______|  ___/|____/
+
+ ApenCoreOS 0.1.0 "Prototype"  ·  x86-64  ·  GPL-3.0-or-later
+ Industrial Micro-OS  ·  UEFI + BIOS  ·  custom init + core module
+apencore login: root (automatic login)
+
+
+Welcome to Ubuntu 24.04 LTS (GNU/Linux 6.8.0-163-generic x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/pro
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+ApenCoreOS 0.1.0 (Prototype) - Industrial Micro-OS
+
+  apencore-ctl info              system overview
+  apencore-ctl health            init + daemon + core module check
+  apencore-ctl service list      supervised services
+  apencore-ctl net list          network interfaces
+  apencore-ctl watchdog status   kernel heartbeat watchdog
+
+Graphical desktop runs on VT7.  Documentation: /usr/share/apencore/QUICKSTART.md
+root@apencore:~#

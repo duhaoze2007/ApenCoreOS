@@ -1,0 +1,12 @@
+[apencore-init 07:47:29] ApenCoreOS init starting (PID 1)
+  apencore-ctl watchdog status   kernel heartbeat watchdog
+root@apencore:~# apencore-ctl service stop 30-heartbeat; apencore-ctl watchdog arm 5; echo WATCHDOG_ARMED
+[apencore-init 07:48:23] stopping 30-heartbeat (pid 144) -> SIGTERM
+[apencore-init 07:48:23] 30-heartbeat stopped (status 0)
+armed=1
+timeout_sec=5
+WATCHDOG_ARMED
+root@apencore:~# [   63.370215] apencore: heartbeat watchdog expired, restarting machine
+[   63.683103] reboot: Restarting system
+[apencore-init 07:48:59] ApenCoreOS init starting (PID 1)
+  apencore-ctl watchdog status   kernel heartbeat watchdog

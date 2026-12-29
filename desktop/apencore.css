@@ -1,0 +1,398 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* ApenCoreOS UI theme: deep-space navy with cyan / violet accents. */
+
+window,
+.background {
+  background-color: #070c16;
+  color: #d8e3f2;
+}
+
+headerbar {
+  background-image: none;
+  background-color: #0b1322;
+  color: #d8e3f2;
+  border-bottom: 1px solid #1b3352;
+  box-shadow: none;
+  padding: 4px 8px;
+}
+
+headerbar .title {
+  font-weight: 600;
+  font-size: 11pt;
+  color: #e7f2ff;
+}
+
+headerbar button {
+  background-color: transparent;
+  border-color: transparent;
+}
+
+headerbar button:hover {
+  background-color: #14263f;
+  border-color: #22d3ee;
+}
+
+button {
+  background-image: none;
+  background-color: #0e1c30;
+  color: #d8e3f2;
+  border: 1px solid #1e3a5f;
+  border-radius: 6px;
+  box-shadow: none;
+  text-shadow: none;
+  -gtk-icon-shadow: none;
+  padding: 5px 10px;
+}
+
+button:hover {
+  background-color: #122843;
+  border-color: #22d3ee;
+}
+
+button:active,
+button:checked {
+  background-color: #0e7490;
+  border-color: #22d3ee;
+  color: #ffffff;
+}
+
+button:disabled {
+  background-color: #0a1320;
+  border-color: #14253c;
+  color: #52698a;
+}
+
+button.destructive-action {
+  border-color: #7f1d1d;
+  color: #fca5a5;
+}
+
+button.destructive-action:hover {
+  background-color: #7f1d1d;
+  color: #ffffff;
+}
+
+button.suggested-action {
+  background-color: #0e7490;
+  border-color: #22d3ee;
+  color: #ffffff;
+}
+
+button.suggested-action:hover {
+  background-color: #0891b2;
+}
+
+entry,
+spinbutton,
+combobox button,
+combobox entry {
+  background-image: none;
+  background-color: #081120;
+  color: #e7f2ff;
+  border: 1px solid #1b3352;
+  border-radius: 6px;
+  box-shadow: none;
+  caret-color: #22d3ee;
+  padding: 4px 7px;
+}
+
+entry:focus,
+spinbutton:focus,
+combobox button:focus {
+  border-color: #22d3ee;
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.35);
+}
+
+textview,
+textview text {
+  background-color: #081120;
+  color: #e7f2ff;
+}
+
+textview text selection {
+  background-color: #0e7490;
+  color: #ffffff;
+}
+
+treeview.view {
+  background-color: #081120;
+  color: #d8e3f2;
+  border-color: #14253c;
+}
+
+treeview.view:selected {
+  background-color: #0e7490;
+  color: #ffffff;
+}
+
+treeview.view header button {
+  background-color: #0b1322;
+  border-radius: 0;
+  border-width: 0 0 1px 0;
+  border-color: #1b3352;
+  font-weight: 600;
+  color: #9fb6d6;
+}
+
+notebook {
+  background-color: #070c16;
+}
+
+notebook tab {
+  background-color: #0b1322;
+  border-color: #14253c;
+  color: #8fa6c4;
+  padding: 6px 14px;
+  box-shadow: none;
+}
+
+notebook tab:checked {
+  color: #22d3ee;
+  box-shadow: inset 0 -2px #22d3ee;
+}
+
+notebook stack {
+  background-color: #070c16;
+}
+
+separator {
+  background-color: #1b3352;
+  min-width: 1px;
+  min-height: 1px;
+}
+
+scrollbar slider {
+  background-color: #1e3a5f;
+  border-radius: 5px;
+  min-width: 7px;
+  min-height: 7px;
+}
+
+scrollbar slider:hover {
+  background-color: #2b5787;
+}
+
+calendar {
+  background-color: #0e1a2d;
+  color: #d8e3f2;
+  border: 1px solid #1b3352;
+  border-radius: 8px;
+  padding: 6px;
+}
+
+calendar:selected {
+  background-color: #0e7490;
+  color: #ffffff;
+}
+
+calendar.header {
+  color: #22d3ee;
+}
+
+switch {
+  background-color: #0e1c30;
+  border-color: #1e3a5f;
+}
+
+switch:checked {
+  background-color: #0e7490;
+  border-color: #22d3ee;
+}
+
+progressbar trough {
+  background-color: #0e1c30;
+  border-radius: 6px;
+  min-height: 8px;
+}
+
+progressbar progress {
+  background-image: none;
+  background-color: #22d3ee;
+  border-radius: 6px;
+  min-height: 8px;
+}
+
+levelbar trough {
+  background-color: #0e1c30;
+  border-radius: 6px;
+}
+
+levelbar block.filled {
+  background-color: #22d3ee;
+  border-radius: 5px;
+}
+
+tooltip {
+  background-color: #0e1a2d;
+  border: 1px solid #22d3ee;
+  color: #e7f2ff;
+}
+
+menu,
+.menu,
+popover {
+  background-color: #0b1322;
+  border: 1px solid #1e3a5f;
+  color: #d8e3f2;
+}
+
+menuitem:hover {
+  background-color: #14304f;
+}
+
+label.dim {
+  color: #8fa6c4;
+}
+
+label.accent {
+  color: #22d3ee;
+}
+
+label.error {
+  color: #f87171;
+}
+
+label.success {
+  color: #34d399;
+}
+
+label.heading {
+  font-weight: 700;
+  font-size: 15pt;
+  color: #e7f2ff;
+}
+
+label.mono {
+  font-family: "DejaVu Sans Mono", "Noto Sans Mono", monospace;
+}
+
+.card {
+  background-color: rgba(14, 26, 45, 0.86);
+  border: 1px solid #1b3352;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.card-accent {
+  border-color: #22d3ee;
+}
+
+.section-title {
+  color: #22d3ee;
+  font-weight: 700;
+  font-size: 10pt;
+  letter-spacing: 1px;
+}
+
+/* ---- desktop shell ---------------------------------------------------- */
+
+.desktop-root {
+  background-color: #050a12;
+}
+
+.panel {
+  background-color: rgba(7, 13, 24, 0.94);
+  border-bottom: 1px solid rgba(34, 211, 238, 0.35);
+}
+
+.panel button {
+  background-color: transparent;
+  border-color: transparent;
+  border-radius: 4px;
+  padding: 4px 8px;
+  color: #cfe0f5;
+}
+
+.panel button:hover {
+  background-color: rgba(34, 211, 238, 0.14);
+  border-color: rgba(34, 211, 238, 0.5);
+  color: #ffffff;
+}
+
+.panel .brand {
+  color: #22d3ee;
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 11pt;
+}
+
+.panel .clock {
+  color: #e7f2ff;
+  font-weight: 600;
+}
+
+.panel .telemetry {
+  color: #8fa6c4;
+  font-size: 9pt;
+}
+
+.launcher-overlay {
+  background-color: rgba(5, 10, 18, 0.97);
+  border: 1px solid rgba(34, 211, 238, 0.45);
+  border-radius: 14px;
+}
+
+.launcher-title {
+  color: #22d3ee;
+  font-weight: 800;
+  font-size: 20pt;
+  letter-spacing: 3px;
+}
+
+.launcher-sub {
+  color: #8fa6c4;
+  font-size: 10pt;
+}
+
+.app-tile {
+  background-color: rgba(14, 26, 45, 0.85);
+  border: 1px solid #1b3352;
+  border-radius: 12px;
+  padding: 14px 10px;
+  min-width: 150px;
+  min-height: 112px;
+}
+
+.app-tile:hover {
+  background-color: #10253f;
+  border-color: #22d3ee;
+  box-shadow: 0 0 14px rgba(34, 211, 238, 0.25);
+}
+
+.app-tile .tile-title {
+  font-weight: 700;
+  color: #e7f2ff;
+  font-size: 10.5pt;
+}
+
+.app-tile .tile-desc {
+  color: #8fa6c4;
+  font-size: 8.5pt;
+}
+
+.app-tile image {
+  color: #22d3ee;
+}
+
+.power-menu button {
+  min-width: 150px;
+}
+
+.wallpaper-title {
+  color: #e7f2ff;
+  font-weight: 800;
+  font-size: 34pt;
+  letter-spacing: 10px;
+}
+
+.wallpaper-sub {
+  color: #22d3ee;
+  font-size: 12pt;
+  letter-spacing: 3px;
+}
+
+.wallpaper-foot {
+  color: #5f7a9d;
+  font-size: 9pt;
+  letter-spacing: 1px;
+}

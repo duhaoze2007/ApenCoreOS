@@ -1,0 +1,17 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Best-effort network bring-up for the live prototype: DHCP on every
+# non-loopback interface.  Failures are recorded and do not stop boot.
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+/usr/bin/udevadm settle --timeout=8 2>/dev/null
+/usr/sbin/ip link set dev lo up 2>/dev/null
+for n in /sys/class/net/*; do
+    [ -e "$n" ] || continue
+    iface=${n##*/}
+    [ "$iface" = "lo" ] && continue
+    /usr/sbin/ip link set dev "$iface" up 2>/dev/null
+    /bin/busybox udhcpc -i "$iface" -q -n -t 4 -T 2 \
+        -s /usr/lib/apencore/udhcpc.script \
+        > "/run/apencore/udhcpc-$iface.log" 2>&1
+done
+exit 0

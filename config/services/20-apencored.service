@@ -1,0 +1,6 @@
+[Service]
+Name=ApenCore System Daemon
+Description=Configuration, telemetry and watchdog RPC service
+Exec=exec /usr/lib/apencore/apencored
+Type=simple
+Restart=always

@@ -1,0 +1,10 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Wait for udev to create a framebuffer/DRM node, then start Xorg on VT7.
+i=0
+while [ $i -lt 40 ]; do
+    [ -e /dev/dri/card0 ] || [ -e /dev/fb0 ] && break
+    i=$((i + 1))
+    sleep 0.25
+done
+exec /usr/bin/xinit /usr/lib/apencore/apencore-session -- :0 vt7 -nolisten tcp

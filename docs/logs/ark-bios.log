@@ -1,0 +1,24 @@
+ApenCore Research Kernel (ARK) 0.1.0
+from-scratch x86-64 core: Multiboot2 boot, 4-level paging, frame allocator,
+heap, PIC/PIT, PS/2 keyboard and serial monitor.  GPL-3.0-or-later.
+
+Bootloader : GRUB 2.12-1ubuntu7.3
+Multiboot2 : magic 0x36d76289, info at 0x1c0400, 2304 bytes
+Display    : 1024x768 framebuffer, 32 bpp
+CPU        : QEMU Virtual CPU version 2.5+
+Memory     : 1023 MiB usable, 1022 MiB free after reservations
+Paging     : identity-mapped 0 .. 4 GiB, 2 MiB pages
+
+Type 'help' for commands, 'test' for the self-tests.
+
+ark> test
+test pmm  : PASS (frames 0x1b4000, 0x1b5000)
+heaptest: PASS
+test timer: PASS (633 -> 663 ticks)
+ARK self-test: ALL PASS
+ark> test
+test pmm  : PASS (frames 0x1b4000, 0x1b5000)
+heaptest: PASS
+test timer: PASS (1392 -> 1422 ticks)
+ARK self-test: ALL PASS
+ark> 

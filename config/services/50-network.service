@@ -1,0 +1,6 @@
+[Service]
+Name=Network Bring-up
+Description=Bring up network interfaces and request DHCP leases
+Exec=exec /usr/lib/apencore/network-up
+Type=oneshot
+Restart=no

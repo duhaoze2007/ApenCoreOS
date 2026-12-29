@@ -1,0 +1,6 @@
+[Service]
+Name=Graphical Session
+Description=X11 + Openbox + ApenCore desktop shell
+Exec=exec /usr/lib/apencore/start-x11
+Type=simple
+Restart=always
