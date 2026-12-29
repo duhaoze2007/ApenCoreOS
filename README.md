@@ -5,6 +5,8 @@ Target: **x86-64** · Boot: **BIOS + UEFI** · License: **GPL-3.0-or-later**
 
 **Website:** [apencoreos.jackdu.cloud](https://apencoreos.jackdu.cloud) · **Release:** [v0.1.0](https://github.com/duhaoze2007/ApenCoreOS/releases/tag/v0.1.0)
 
+**Developer & API docs:** [English](docs/api/README.md) · [简体中文](docs/api/README.zh-CN.md) · [Website API reference](https://apencoreos.jackdu.cloud/api/)
+
 ApenCoreOS 是一个处于 **Prototype（原型）** 阶段的操作系统项目：用 C 编写自研的
 PID 1 服务监管器、系统配置守护进程、内核心跳/遥测模块、GTK3 桌面外壳与一组
 系统小工具，并打包成可直接启动的 x86-64 混合 ISO（BIOS 与 UEFI 都能启动）。
