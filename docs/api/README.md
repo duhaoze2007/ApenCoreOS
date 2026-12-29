@@ -82,7 +82,7 @@ Do not build request strings from untrusted input. The daemon validates hostname
 | `START <name>` | `OK` + `pid=<pid>`, or `already_running=1`; `ERR` on failure | Clears an intentional manual stop. |
 | `STOP <name>` | `OK` | Sends SIGTERM, then SIGKILL after 3 s. |
 | `RESTART <name>` | `OK` | Stops then starts again (after the process exits). |
-| `LOGS <name> [N]` | `OK` + raw log tail | `N` defaults to 80, clamped to 1..2000; at most the last 128 KiB is read. |
+| `LOGS <name> [N]` | `OK` + raw log tail | `N` defaults to 80; values above 2000 are clamped; at most the last 128 KiB is read. |
 | `SHUTDOWN poweroff` / `SHUTDOWN reboot` | `OK`, then shutdown begins | Any argument other than `reboot` means poweroff. Services get SIGTERM, then the system calls `reboot(2)`. |
 
 `LIST` rows are tab-separated:
@@ -338,7 +338,7 @@ The process runs as root. `Exec=` is executed through `/bin/sh -c`; use `exec /p
 
 ### 6.3 Adding a service
 
-Create the file, then either reboot or reload it through the supervisor. The supervisor reads files only at startup; after creating a new file, a `RESTART` of an existing service does not reload the service list. For a live change, install the file and use a new boot, or add the service to the image.
+Create the file, then reboot (or add the service to the image and build a new ISO). The supervisor reads service files only at startup; a `RESTART` of an existing service never reloads the service list, and there is no reload command in 0.1.0.
 
 Example `/etc/apencore/services/70-hello.service`:
 

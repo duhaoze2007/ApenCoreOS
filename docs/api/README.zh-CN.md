@@ -82,7 +82,7 @@ socket 位于 `/run/apencore/`，权限 `0600`，属主 root。0.1.0 中服务�
 | `START <name>` | `OK` + `pid=<pid>`，或 `already_running=1`；失败返回 `ERR` | 清除手动 STOP 状态。 |
 | `STOP <name>` | `OK` | 发送 SIGTERM；3 秒后仍存活则 SIGKILL。 |
 | `RESTART <name>` | `OK` | 停止后在进程退出时重新启动。 |
-| `LOGS <name> [N]` | `OK` + 原始日志尾部 | `N` 默认 80，范围 1..2000；最多读取末尾 128 KiB。 |
+| `LOGS <name> [N]` | `OK` + 原始日志尾部 | `N` 默认 80；超过 2000 会被截断；最多读取末尾 128 KiB。 |
 | `SHUTDOWN poweroff` / `SHUTDOWN reboot` | 返回 `OK`，随后开始关机 | 除 `reboot` 外的参数都按 poweroff 处理。先向所有服务发 SIGTERM，再调用 `reboot(2)`。 |
 
 `LIST` 行为制表符分隔：
@@ -338,7 +338,7 @@ int main(void)
 
 ### 6.3 添加服务
 
-创建文件后，要么重启，要么通过监管器重新加载。监管器只在启动时读取服务文件；创建新文件后，对已有服务执行 `RESTART` 不会重新加载服务列表。实时系统中若要立即生效，请将服务加入镜像后重新启动。
+创建文件后需要重启（或者把服务加入镜像后重新构建 ISO）。监管器只在启动时读取服务文件；对已有服务执行 `RESTART` 不会重新加载服务列表，0.1.0 也没有 reload 命令。
 
 示例 `/etc/apencore/services/70-hello.service`：
 
